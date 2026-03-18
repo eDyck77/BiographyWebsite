@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" class="contactB">
+    <head>
+        <meta charset="UTF-8">
+        <title>Contact Form by Eric Dyck</title>
+        <link href="../CSS/myersReset.css" rel="resetStyleSheet">
+        <link href="../CSS/final.css" rel="stylesheet">
+    </head>
+    <body id="contact">
+    <nav id="nav">
+        <ul>
+            <li><a href="Main.html">BIOGRAPHY</a></li>
+            <li id="about"><a href="#About">ABOUT ME</a>
+                <ul>
+                    <li class="aboutD"><a href="AboutMe/employeeHistory.html">EMPLOYEE HISTORY</a></li>
+                    <li class="aboutD"><a href="AboutMe/schooling.html">SCHOOLING</a></li>
+                    <li class="aboutD"><a href="AboutMe/hobbies.html">HOBBIES</a></li>
+                    <li class="aboutD"><a href="AboutMe/skills.html">SKILLS</a></li>
+                </ul>
+            </li>
+            <li id="projects"><a href="#Projects">PROJECTS</a>
+                <ul>
+                    <li id="rgc"><a href="ProjectsHtml/rgcGroup.html">RGC GROUP</a></li>
+                    <li id="trivia"><a href="ProjectsHtml/triviaChase.html">TRIVIA CHASE</a></li>
+                    <li id="gretzky"><a href="ProjectsHtml/gretzky.html">GRETZKY PRESENTATION</a></li>
+                    <li id="mid"><a href="ProjectsHtml/midterm.html">110 MIDTERM BIO</a></li>
+                </ul>
+            </li>
+            <li><a href="contactForm.html">CONTACT</a></li>
+        </ul>
+    </nav>
+        
+        <form action="submitForm.php" method="post">
+            <fieldset>
+                <label id="labelOne" class="name" >Name:
+                    <input type="text" id="name" name="name" required />
+                </label>
+                <br>
+                <label id="labelOne">Email:
+                    <input type="email" id="email" name="email" required />
+                </label>
+                <br>
+                <label id="labelOne">Phone Number:
+                    <input type="number" id="phone" name="phone" required />
+                </label>
+                <br>
+                <label id="reach">Best to Reach You:</label>
+                <input type="radio" name="phoneTwo" value="Phone" id="phoneTwo" />
+                <label for="phoneTwo">Phone</label>
+                <input type="radio" name="emailTwo" value="Email" id="emailTwo" />
+                <label for="emailTwo">Email</label>
+                <br>
+                <input type="submit" id="submit" name="submit" value="SUBMIT" />
+            </fieldset>
+
+        </form>
+    </body>
+</html>
